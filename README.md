@@ -1,12 +1,5 @@
 # Olá, meu nome é Murilo 👋
 
-
-## 🚀 Sobre mim
-- Busco me aprofundar na área de Engenharia de Software
-- Otimização e Qualidade de Software
-- Foco em desenvolvimento back-end
-
-
 ## 🔗 Links
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/murilo-sousa-de-assis-a6b547255?utm_source=share_via&utm_content=profile&utm_medium=member_ios/)
 
