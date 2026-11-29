@@ -9,4 +9,4 @@
 
 ## Stacks utilizadas
 
-[![Back end](https://skillicons.dev/icons?i=c,fortran,git,java,javascript,python,mongo,docker,postgresql)](https://skillicons.dev)
+[![Back end](https://skillicons.dev/icons?i=c,git,java,javascript,python,golang,mongo,docker,postgresql)](https://skillicons.dev)
